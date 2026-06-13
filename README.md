@@ -1,0 +1,2 @@
+# SIGED-certificado-preparatoria-autenticacion-MUCA051214HCCTNLA3
+MUCA051214HCCTNLA3
